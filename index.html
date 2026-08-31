@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="A space for students to speak, reflect and be heard."
+    >
+
+    <meta
+        name="theme-color"
+        content="#f3f0e8"
+    >
+
+    <title>Say It. We're Listening.</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main CSS -->
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         BACKGROUND
+         ========================================= -->
+
+    <div class="grain"></div>
+
+    <div class="background-circle circle-one"></div>
+
+    <div class="background-circle circle-two"></div>
+
+
+    <!-- =========================================
+         MAIN
+         ========================================= -->
+
+    <main class="main-container">
+
+
+        <!-- =====================================
+             TOP BAR
+             ===================================== -->
+
+        <header class="top-bar">
+
+            <div class="brand-mark">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+
+            <div class="top-text">
+                A SPACE TO BE HEARD
+            </div>
+
+
+            <div class="top-status">
+
+                <span class="status-dot"></span>
+
+                <span>
+                    OPEN
+                </span>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =====================================
+             HERO
+             ===================================== -->
+
+        <section class="hero-section">
+
+
+            <div class="hero-number">
+                01
+            </div>
+
+
+            <div class="hero-content">
+
+                <p class="hero-kicker">
+                    YOUR VOICE
+                </p>
+
+
+                <h1>
+
+                    SAY IT.
+
+                    <br>
+
+                    <span>
+                        WE'RE LISTENING.
+                    </span>
+
+                </h1>
+
+
+                <p class="hero-description">
+
+                    Something you wish was different?
+                    <br>
+
+                    Something you think we should know?
+
+                </p>
+
+            </div>
+
+
+            <div class="hero-side-text">
+
+                NO NAMES.
+                <br>
+
+                NO JUDGEMENT.
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             DIVIDER
+             ===================================== -->
+
+        <div class="divider">
+
+            <span></span>
+
+            <span>
+                SCROLL TO SPEAK
+            </span>
+
+            <span></span>
+
+        </div>
+
+
+
+        <!-- =====================================
+             FEEDBACK AREA
+             ===================================== -->
+
+        <section class="voice-section">
+
+
+            <div class="section-label">
+
+                <span>
+                    YOUR WORDS
+                </span>
+
+                <span>
+                    02
+                </span>
+
+            </div>
+
+
+            <div class="writing-area">
+
+
+                <div class="question">
+
+                    <span class="question-mark">
+                        ?
+                    </span>
+
+                    <h2>
+                        What's<br>
+                        on your mind?
+                    </h2>
+
+                </div>
+
+
+
+                <div class="input-container">
+
+                    <textarea
+                        id="feedback"
+                        maxlength="1000"
+                        placeholder="Start typing..."
+                        aria-label="Your opinion"
+                    ></textarea>
+
+
+                    <div class="input-footer">
+
+                        <div class="input-hint">
+
+                            <span class="tiny-line"></span>
+
+                            <span>
+                                Be honest. Be yourself.
+                            </span>
+
+                        </div>
+
+
+                        <div class="character-counter">
+
+                            <span id="counter">
+                                0
+                            </span>
+
+                            <span>
+                                /1000
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 SUBMIT AREA
+                 ================================= -->
+
+            <div class="submit-area">
+
+
+                <div class="anonymous-note">
+
+                    <div class="shield">
+                        ◇
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            ANONYMOUS
+                        </strong>
+
+                        <p>
+                            No name. No personal details.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    id="submitBtn"
+                    type="button"
+                    class="submit-button"
+                >
+
+                    <span>
+                        SEND
+                    </span>
+
+                    <span class="send-arrow">
+                        →
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SUCCESS
+             ===================================== -->
+
+        <section
+            class="thank-you"
+            id="thankYou"
+        >
+
+
+            <div class="success-number">
+                03
+            </div>
+
+
+            <div class="success-content">
+
+                <p>
+                    RECEIVED
+                </p>
+
+                <h2>
+                    HEARD.
+                </h2>
+
+                <span>
+                    Your voice has been received.
+                </span>
+
+            </div>
+
+
+            <div class="success-mark">
+                ✓
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             TIMELINE
+             ===================================== -->
+
+        <section class="timeline-section">
+
+
+            <div class="timeline-header">
+
+                <span>
+                    WHY THIS MATTERS
+                </span>
+
+                <span>
+                    04
+                </span>
+
+            </div>
+
+
+
+            <div class="timeline">
+
+
+                <div class="timeline-block">
+
+                    <span class="timeline-title">
+                        YESTERDAY.
+                    </span>
+
+                    <span class="timeline-description">
+                        The struggles we faced.
+                    </span>
+
+                </div>
+
+
+                <div class="timeline-arrow">
+                    →
+                </div>
+
+
+                <div class="timeline-block">
+
+                    <span class="timeline-title">
+                        TODAY.
+                    </span>
+
+                    <span class="timeline-description">
+                        The things we question.
+                    </span>
+
+                </div>
+
+
+                <div class="timeline-arrow">
+                    →
+                </div>
+
+
+                <div class="timeline-block">
+
+                    <span class="timeline-title">
+                        TOMORROW.
+                    </span>
+
+                    <span class="timeline-description">
+                        The changes we create.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             FOOTER
+             ===================================== -->
+
+        <footer class="footer">
+
+            <div>
+                YOUR VOICE STARTS HERE.
+            </div>
+
+
+            <div>
+                2026
+            </div>
+
+        </footer>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         JAVASCRIPT
+         ========================================= -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
